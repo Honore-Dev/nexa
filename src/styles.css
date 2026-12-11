@@ -1,1 +1,33 @@
 /* You can add global styles to this file, and also import other style files */
+:root {
+  --lilas: #cdbdff;
+  --vert_menthe: #7be0a8;
+  --fond_de_page: #f7f5ff;
+  --encre: #1b1b1b;
+
+}
+
+input{
+  display:block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 16px;
+  border: 2px solid var(--encre);
+  border-radius: 10px;
+
+}
+
+button{
+  width: 100%;
+  padding: 10px;
+  background-color: var(--vert_menthe);
+  border: 2px solid var(--encre);
+  border-radius: 10px;
+  box-shadow: 4px 4px 0 var(--encre);
+  cursor: pointer;
+}
+
+body{
+  margin:0;
+  font-family: 'Bricolage Grotesque', sans-serif;
+}

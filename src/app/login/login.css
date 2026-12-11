@@ -1,0 +1,35 @@
+.page{
+  display:flex;
+  min-height:100vh;
+}
+
+.gauche{
+  flex:1;
+  background-color:var(--lilas);
+  padding:40px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+
+}
+
+.droite{
+  flex:1;
+  background-color:var(--fond_de_page);
+  padding:40px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  max-width:550px;
+}
+
+.highlight{
+  color:var(--vert_menthe);
+  font-weight:bold;
+}
+
+.h1{
+  font-size:70px;
+  margin-bottom:20px;
+}
+

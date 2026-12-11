@@ -1,0 +1,16 @@
+<div class="carte">
+  <div class="entete">
+    <span class="rond">{{post().author[0] }}</span>
+    <div class="infos">
+      <h3>{{post().author}}</h3>
+      <p>{{post().time}}</p>
+    </div>
+  </div>
+
+  <p>{{post().content}}</p>
+  <button class="boutons"> J'aime · {{post().likes}}</button>
+  @if (post().likes >= 20) {
+  <span class="badge">Populaire</span>
+  }
+
+</div>

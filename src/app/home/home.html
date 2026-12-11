@@ -1,0 +1,29 @@
+
+<header class="barre">
+  <div>
+    <h2 class="logo">nexa</h2>
+  </div>
+
+  <div>
+    <a routerLink="home">Accueil</a>
+  </div>
+</header>
+<main class="contenu">
+  <h1>Salut {{userName}}</h1>
+  @if (posts.length > 0) {
+    <p>{{posts.length}} publications dans ton fil</p>
+  }@else {
+    <p>Ton fil est vide pour le moment.</p>
+  }
+  <p>si tu ajoute 2 autres publications, tes publications seront au nombre de {{posts.length + 2}}</p>
+
+  <div class="carte">
+    @for (post of posts; track post.id) {
+      <app-post-card [post]="post"></app-post-card>
+    }@empty {
+      <p>Aucune publication pour le moment.</p>
+    }
+  </div>
+
+  <p>Le nombre total de likes est de {{totalLikes()}}</p>
+</main>

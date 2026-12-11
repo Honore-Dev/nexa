@@ -1,0 +1,20 @@
+.logo{
+  display: flex;
+  margin: 0;
+  font-family: 'Bricolage Grotesque', sans-serif;
+}
+
+.barre{
+  display: flex;
+  background-color: var(--lilas);
+  padding: 12px 24px;
+  justify-content: space-between;
+  align-items:center;
+}
+
+.contenu{
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
